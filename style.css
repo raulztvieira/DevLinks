@@ -62,6 +62,7 @@
     width: 64px;
 
     margin: 4px auto;
+    cursor: pointer;
   }
 
   #switch button {
@@ -70,6 +71,7 @@
     background: white var(--switch-bg-url) no-repeat center;
     border: 0;
     border-radius: 50%; /* arredonda o background */
+    cursor: pointer;
 
     position: absolute; /* Definir uma posição fixa ao elemento */
     top: 50%;

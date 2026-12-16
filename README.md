@@ -1,52 +1,94 @@
-<h1 align="center"> DevLinks </h1>
+# DevLinks
 
-<p align="center">
-Programa exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnologias WEB. <br/>
-<a href="https://lp.rocketseat.com.br/devlinks/inscricao?utm_source=github&utm_medium=descricao&utm_campaign=capture-devlinks&utm_term=organic&utm_content=descricao-github-mayk-brito">Estude esse projeto em formato de vídeo clicando aqui.</a>
-</p>
+Página de links estilo cartão de visitas online, feita com HTML, CSS e JavaScript puro.
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
-</p>
+O projeto foi desenvolvido em 2023 durante programa gratuito da Rocketseat, com foco em estrutura de página, estilização com variáveis CSS, tema claro e escuro e responsividade.
 
-<p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=49AA26&labelColor=000000">
-</p>
-
-<br>
+🚀 **Demonstração:** https://raulztvieira.github.io/DevLinks/
 
 <p align="center">
   <img alt="projeto DevLinks" src=".github/preview.jpg" width="100%">
 </p>
 
-## 🚀 Tecnologias
+## ✨ Funcionalidades
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+- Perfil com avatar e nome de usuário
+- Lista de links principais em botões
+- Ícones de redes sociais
+- Tema claro e tema escuro com interruptor
+- Fundos diferentes para celular e computador
+- Efeito vidro nos botões e no interruptor
+- Layout responsivo e centralizado
 
-- HTML e CSS
-- JavaScript
-- Git e Github
-- Figma
+## 🛠️ Tecnologias
 
-## 💻 Projeto
+- HTML5
+- CSS3, com variáveis, Flexbox, media queries e `backdrop-filter`
+- JavaScript puro para alternância de tema
+- Ionicons para os ícones sociais
+- Fonte Inter, do Google Fonts
+- Figma para o layout de referência
 
-O DevLinks é um agregador de links para usar como cartão de visitas online.
+## 💻 Como executar
 
-- [Acesse o projeto finalizado, online](https://maykbrito.github.io/devlinks)
+Clone o repositório:
 
-- [Assistir aulas](https://lp.rocketseat.com.br/devlinks/inscricao?utm_source=github&utm_medium=descricao&utm_campaign=capture-devlinks&utm_term=organic&utm_content=descricao-github-mayk-brito)
+```bash
+git clone https://github.com/raulztvieira/DevLinks.git
+cd DevLinks
+```
 
-## 🔖 Layout
+Depois, abra o `index.html` no navegador ou use um servidor local, como a extensão Live Server do VS Code.
 
-Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/community/file/1187422022288947321). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+## 📁 Estrutura do projeto
 
-## :memo: Licença
+```text
+DevLinks/
+├── .github/
+│   └── preview.jpg
+├── assets/
+│   ├── avatar.png
+│   ├── bg-desktop-dark.jpg
+│   ├── bg-desktop-light.jpg
+│   ├── bg-mobile-dark.jpg
+│   ├── bg-mobile-light.jpg
+│   ├── moon-stars.svg
+│   └── sun.svg
+├── index.html
+├── LICENSE
+├── script.js
+└── style.css
+```
 
-Esse projeto está sob a licença MIT.
+## 📚 O que foi praticado neste projeto
 
----
+- Estruturar uma página com HTML semântico básico
+- Usar variáveis CSS para trocar tema claro e escuro sem duplicar estilos
+- Trabalhar com fundos responsivos para mobile e desktop
+- Criar efeito vidro com `backdrop-filter`
+- Alternar classes com JavaScript para controlar o tema
+- Usar ícones e fonte por CDN
 
-Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
+## ⚠️ Limitações atuais
+
+É uma página de links simples e estática: os links são fixos no HTML, o tema escolhido não é salvo ao recarregar a página e não há painel para editar os links.
+
+## 🔭 Próximas melhorias possíveis
+
+- Salvar o tema preferido no navegador
+- Melhorar a acessibilidade com rótulos nos ícones e no interruptor de tema
+- Atualizar os links da lista para destinos reais
+
+## 👤 Autor
+
+Desenvolvido por **Raul Vieira Gonçalves** como projeto de estudo e portfólio de frontend.
+
+💼 LinkedIn: https://www.linkedin.com/in/raul-vieira-goncalves
+
+## 🎨 Créditos dos assets
+
+As imagens de fundo e os ícones de sol e lua em `assets/` vieram do material do programa da Rocketseat usado no desenvolvimento deste projeto de estudo. Os direitos pertencem aos respectivos autores. O avatar é foto pessoal do autor.
+
+## 📄 Licença
+
+O código deste projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes. As imagens de fundo e os ícones em `assets/` não estão cobertos pela licença MIT.
